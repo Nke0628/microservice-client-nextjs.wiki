@@ -5,3 +5,6 @@ https://nke0628.github.io/microservice-client-nextjs
 
 # react-hook-form
 https://nk0628.atlassian.net/wiki/external/ZTZiOWYxNWU1M2Q3NDczZGI4NTI2OGI4MzU5MDUwNWM
+
+# テーブル構成
+https://nk0628.atlassian.net/wiki/external/NmMxNmZmMDQ0MDk3NDY2OGFjNDJlMDA0YjJkZmJkYTA
