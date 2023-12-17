@@ -8,3 +8,6 @@ https://nk0628.atlassian.net/wiki/external/ZTZiOWYxNWU1M2Q3NDczZGI4NTI2OGI4MzU5M
 
 # テーブル構成
 https://nk0628.atlassian.net/wiki/external/NmMxNmZmMDQ0MDk3NDY2OGFjNDJlMDA0YjJkZmJkYTA
+
+# urql問題
+https://nk0628.atlassian.net/wiki/external/YzY3MDkzMmEzMTQ3NDNiZWIxZDQxMjQwYWVmZjlkMDc
