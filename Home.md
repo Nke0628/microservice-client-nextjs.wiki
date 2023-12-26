@@ -11,3 +11,6 @@ https://nk0628.atlassian.net/wiki/external/NmMxNmZmMDQ0MDk3NDY2OGFjNDJlMDA0YjJkZ
 
 # urql問題
 https://nk0628.atlassian.net/wiki/external/YzY3MDkzMmEzMTQ3NDNiZWIxZDQxMjQwYWVmZjlkMDc
+
+# 管理職上長
+https://nk0628.atlassian.net/wiki/external/OTEzN2YxOGY2NmM5NDJlZmIwNjVmNGIxNTM4ODY2YjQ
