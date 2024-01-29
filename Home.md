@@ -17,3 +17,6 @@ https://nk0628.atlassian.net/wiki/external/OWJkZGJmMGMzMTM4NDdlZThkOTQxMjRiNWIzZ
 
 ###  360
 https://nk0628.atlassian.net/wiki/external/OWJkZGJmMGMzMTM4NDdlZThkOTQxMjRiNWIzZWUxYTU
+
+### amazon workspaces web
+https://nk0628.atlassian.net/wiki/external/ODEwYmZhNzc5YjY2NDFmMzhjZTc4ZjA3MWFmMWJlZjE
