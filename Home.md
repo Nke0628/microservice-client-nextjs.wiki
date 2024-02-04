@@ -23,3 +23,6 @@ https://nk0628.atlassian.net/wiki/external/ODEwYmZhNzc5YjY2NDFmMzhjZTc4ZjA3MWFmM
 
 ### skydiv
 https://nk0628.atlassian.net/wiki/external/NmIyNTNhMmQzYWZlNDZiNjgzM2VlNTljN2UzOWU1NWQ
+
+### 要件定義
+https://nk0628.atlassian.net/wiki/external/M2YwMmNmZjQ0ODk5NDk0YTg5NTlmMTFkODFlZDJmNTg
