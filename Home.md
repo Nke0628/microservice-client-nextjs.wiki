@@ -26,3 +26,6 @@ https://nk0628.atlassian.net/wiki/external/NmIyNTNhMmQzYWZlNDZiNjgzM2VlNTljN2UzO
 
 ### 要件定義
 https://nk0628.atlassian.net/wiki/external/M2YwMmNmZjQ0ODk5NDk0YTg5NTlmMTFkODFlZDJmNTg
+
+### 課題
+https://nk0628.atlassian.net/wiki/external/ZjU3MGFkYTZiMjk1NGY5ZjhkYTE5NjNiNjFiZDE0N2I
