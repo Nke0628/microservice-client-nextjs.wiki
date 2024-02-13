@@ -52,7 +52,7 @@ searchParam
 https://nk0628.atlassian.net/wiki/external/NDdkMmQ4MjZhYjAzNDQ0YWI5M2UyMTI5MWQ5ZTE5MjU
 
 pages router
-https://nk0628.atlassian.net/wiki/spaces/~634d38de76b91b62562b1ad3/pages/73007307/Pages+Router
+https://nk0628.atlassian.net/wiki/external/ODU3ZjU5NGQ2ZWViNDEyZGJiMzYzZGRhM2FiNzhhYmI
 
 命名
 https://nk0628.atlassian.net/wiki/external/ODAxZGQ4ZWEzOWE1NDAxN2FiMTBlNThmODA0YzYwMjM
