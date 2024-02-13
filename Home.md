@@ -47,3 +47,15 @@ https://nk0628.atlassian.net/wiki/external/MWQ4OGNmZTZkZjA5NDk1Njg2OWVhOTRiZTA5Z
 
 date
 https://nk0628.atlassian.net/wiki/external/N2I4NmI5MjQ1ODg3NDRmMWJlZGQxODFhNTc4NzM4NzM
+
+searchParam
+https://nk0628.atlassian.net/wiki/external/NDdkMmQ4MjZhYjAzNDQ0YWI5M2UyMTI5MWQ5ZTE5MjU
+
+pages router
+https://nk0628.atlassian.net/wiki/spaces/~634d38de76b91b62562b1ad3/pages/73007307/Pages+Router
+
+命名
+https://nk0628.atlassian.net/wiki/external/ODAxZGQ4ZWEzOWE1NDAxN2FiMTBlNThmODA0YzYwMjM
+
+クラス生成
+https://nk0628.atlassian.net/wiki/external/YWNhZDI1MDA5YjBmNDMyNGEwNjE5MmU5MTM4ZTk3MmI
