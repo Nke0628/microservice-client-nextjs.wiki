@@ -65,3 +65,39 @@ https://nk0628.atlassian.net/wiki/external/YjRmNjlkYjI5NTM4NGQyMDg5NGU4MzExNzNhN
 
 処理
 https://nk0628.atlassian.net/wiki/external/YzViNTIzODUwZDZlNDJjNWFhZmY5ZTQ4YTg1NjFjZTI
+
+optional
+https://nk0628.atlassian.net/wiki/external/NjVkNTllNzQ1ZDM0NGRhNmI1OTkyZTA3YTJmOGUzZjg
+
+enum
+https://nk0628.atlassian.net/wiki/external/ODQ5YTYxY2JmYmJkNDBkNTkxMzc3N2M5OGZjNjhjMmE
+
+スニペット
+https://nk0628.atlassian.net/wiki/external/ZmE2NGI4MDQ0ZmUyNDVmYTg5ZjBkOGUwNjhiNjY2ZWQ
+
+ショートカット
+https://nk0628.atlassian.net/wiki/external/MjYzNzZhZWI1NWFiNDIxOTk2NjNiMGNiY2NhZjJjNTg
+
+スタータスコード
+https://nk0628.atlassian.net/wiki/external/YzQ5Yzc4OTc3Nzk0NDdjN2EzOWVjMDI0NGQ3MWU2ZGQ
+
+metadata
+https://nk0628.atlassian.net/wiki/external/OTk5MTI0OTc5MTRlNDlkMmFkYzE3ZTg1ZTk2NDU0ZmM
+
+richer error model
+https://nk0628.atlassian.net/wiki/external/ZDM3YjcxZWQ3ZGE2NDUyZGI5OWQyZDhkMzc4YzFjYWE
+
+prisma 
+https://nk0628.atlassian.net/wiki/external/Y2Y2MjQxZjM5OTljNDgzYTk1YWExODQ3OGY4MzgxNDk
+
+argument host
+https://nk0628.atlassian.net/wiki/external/MjY1YTdjMDUwYTMwNDkxOTliNDZjYzVkYWMyYWViODQ
+
+grpc error handling
+https://nk0628.atlassian.net/wiki/external/YTJjNzE0NjRlNGE0NGI0Njk0ZmRkMjdhYmFlYTRiYjA
+
+cqrs
+https://nk0628.atlassian.net/wiki/external/Zjc2NmVhODgwYTA0NDBiMGJlYTM2NDE0N2ZiOWViZDk
+
+watchとgetvalues
+https://nk0628.atlassian.net/wiki/external/MTlkMDA0YjllYTIwNDY3OTk0ZTYzNWU2YWEyNDEyNDc
