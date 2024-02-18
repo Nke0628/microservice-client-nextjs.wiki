@@ -101,3 +101,6 @@ https://nk0628.atlassian.net/wiki/external/Zjc2NmVhODgwYTA0NDBiMGJlYTM2NDE0N2ZiO
 
 watchとgetvalues
 https://nk0628.atlassian.net/wiki/external/MTlkMDA0YjllYTIwNDY3OTk0ZTYzNWU2YWEyNDEyNDc
+
+休業前手続き
+https://nk0628.atlassian.net/wiki/external/YzViNTIzODUwZDZlNDJjNWFhZmY5ZTQ4YTg1NjFjZTI
