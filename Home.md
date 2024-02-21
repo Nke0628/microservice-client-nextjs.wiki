@@ -113,3 +113,5 @@ https://nk0628.atlassian.net/wiki/external/OGI3MzExZDBiZmQwNDI5MWFkZThkOGQyNGI0M
 
 react-hook-formの型
 https://nk0628.atlassian.net/wiki/external/OGFlNDk2YTIyMmI4NGMzOGJlYzk2ZjJiYTAxOGQ5ODk
+
+transform https://nk0628.atlassian.net/wiki/external/ZTJhOGNiYTQ2N2Q3NGMxYmI5ZWEyYWI5NmM1YTY0M2Y
