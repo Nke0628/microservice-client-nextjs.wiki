@@ -122,3 +122,9 @@ https://nk0628.atlassian.net/wiki/external/NDNhMWYzMzBlMTA1NDY1MGJlYzM1NGZjNmYyY
 
 prisma mjlti client
 https://nk0628.atlassian.net/wiki/external/ZDAyMzQxN2EwNzg5NGY1NDlkYjk0MTA1YmE1ODQ4ZmY
+
+人事考課
+https://nk0628.atlassian.net/wiki/external/MzkwZTFhMmFkNzg3NDZiMmJkNzVhZjI2ODE2ZTdkODM
+
+外部公開
+https://nk0628.atlassian.net/wiki/external/NDExZmQ2NTgwNTM1NDg0MjlhMDk1ZjVmZmQ1MTVkYzM
