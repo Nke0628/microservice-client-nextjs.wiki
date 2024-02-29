@@ -134,3 +134,6 @@ https://nk0628.atlassian.net/wiki/external/Y2IyODA4OGE2MGI4NDk5YzgwNzlhNWY3NGFmY
 
 人事考課
 https://nk0628.atlassian.net/wiki/external/MDJlMDEzZmYzZTNmNGRkYmI3NGVhZWE3ZGYyZGY4OTk
+
+ビジネスロジック
+https://nk0628.atlassian.net/wiki/external/NGM3YmM2YWZjNWU2NDE5Yzg0YWVkMWM4NzA5OTI5ZTM
