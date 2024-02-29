@@ -137,3 +137,6 @@ https://nk0628.atlassian.net/wiki/external/MDJlMDEzZmYzZTNmNGRkYmI3NGVhZWE3ZGYyZ
 
 ビジネスロジック
 https://nk0628.atlassian.net/wiki/external/NGM3YmM2YWZjNWU2NDE5Yzg0YWVkMWM4NzA5OTI5ZTM
+
+出生報告
+https://nk0628.atlassian.net/wiki/external/ZDk3NDgyOWIwMTAyNDFlNzk0MmM4NjU3Yjc5ZGFmZGU
