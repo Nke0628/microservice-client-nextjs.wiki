@@ -59,7 +59,7 @@ https://nk0628.atlassian.net/wiki/external/ODAxZGQ4ZWEzOWE1NDAxN2FiMTBlNThmODA0Y
 
 クラス生成
 https://nk0628.atlassian.net/wiki/external/YWNhZDI1MDA5YjBmNDMyNGEwNjE5MmU5MTM4ZTk3MmI
-
+https://github.com/Nke0628/microservice-client-nextjs/wiki/_new
 はま
 https://nk0628.atlassian.net/wiki/external/YjRmNjlkYjI5NTM4NGQyMDg5NGU4MzExNzNhNTgzZTg
 
@@ -142,3 +142,6 @@ https://nk0628.atlassian.net/wiki/external/NGM3YmM2YWZjNWU2NDE5Yzg0YWVkMWM4NzA5O
 https://nk0628.atlassian.net/wiki/external/ZDk3NDgyOWIwMTAyNDFlNzk0MmM4NjU3Yjc5ZGFmZGU
 
 jest https://nk0628.atlassian.net/wiki/external/MWY5MmU5ZTZiNjkzNDg1NmFiNDMyMTVmNzRjMDRiNDI
+
+fragment
+https://nk0628.atlassian.net/wiki/external/NWEzZTNhOGE0N2UwNDZjOGEyN2U1YjM0NDMyN2Y2NGY
