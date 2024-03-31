@@ -151,3 +151,6 @@ https://nk0628.atlassian.net/wiki/external/MDYwZTY3NGU1ZDg4NGQ1ZWIwZDlkNzU0ZDUyM
 
 build
 https://nk0628.atlassian.net/wiki/external/N2M0N2NmODNlMGM1NGFlMjg4Yzg2MjQ1MGZhNTJhODQ
+
+enum
+https://nk0628.atlassian.net/wiki/spaces/~634d38de76b91b62562b1ad3/pages/107806797/GraphQL+Enum
