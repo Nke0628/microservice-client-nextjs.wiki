@@ -157,3 +157,6 @@ https://nk0628.atlassian.net/wiki/spaces/~634d38de76b91b62562b1ad3/pages/1078067
 
 目標
 https://nk0628.atlassian.net/wiki/external/NDk5NjI0MzE2OWJjNDAwYjljYmYxOWFlZTMwM2Y4Mzc
+
+intersection
+https://nk0628.atlassian.net/wiki/external/NDIwMzlkZDdiZjI1NDFkYzg3ZTcxOGI2Zjc2NmQ0YWY
