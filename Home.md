@@ -160,3 +160,6 @@ https://nk0628.atlassian.net/wiki/external/NDk5NjI0MzE2OWJjNDAwYjljYmYxOWFlZTMwM
 
 intersection
 https://nk0628.atlassian.net/wiki/external/NDIwMzlkZDdiZjI1NDFkYzg3ZTcxOGI2Zjc2NmQ0YWY
+
+batchload
+https://nk0628.atlassian.net/wiki/external/NTAzNjliNmZhZTU3NDM1ZjlmNjZhNzdjYTVkZTY0ZTY
