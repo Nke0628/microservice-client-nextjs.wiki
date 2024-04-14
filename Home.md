@@ -164,4 +164,8 @@ https://nk0628.atlassian.net/wiki/external/NDIwMzlkZDdiZjI1NDFkYzg3ZTcxOGI2Zjc2N
 batchload
 https://nk0628.atlassian.net/wiki/external/NTAzNjliNmZhZTU3NDM1ZjlmNjZhNzdjYTVkZTY0ZTY
 
+stack
 https://nk0628.atlassian.net/wiki/external/MWYyYTI2ZTYwOGJiNDVjZThmMzI2NWRjZjExYzEwYWI
+
+ガイドライン
+https://nk0628.atlassian.net/wiki/external/MDVkOTM3Zjc3YTIyNGRlM2IwZTc3MzBhOThkOGUxYWE
