@@ -172,3 +172,6 @@ https://nk0628.atlassian.net/wiki/external/MDVkOTM3Zjc3YTIyNGRlM2IwZTc3MzBhOThkO
 
 graphql type
 https://nk0628.atlassian.net/wiki/external/ODdkYmE3ZWZkYTE2NDg0Y2E5MmU0Y2U0ZWZhYzdkZmY
+
+graphql の enum
+https://nk0628.atlassian.net/wiki/external/ZTgxZGI5MzMyNGVhNGM1MmI5YzExNTc0YTQ1YWQyMjM
