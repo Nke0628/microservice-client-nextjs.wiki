@@ -169,3 +169,6 @@ https://nk0628.atlassian.net/wiki/external/MWYyYTI2ZTYwOGJiNDVjZThmMzI2NWRjZjExY
 
 ガイドライン
 https://nk0628.atlassian.net/wiki/external/MDVkOTM3Zjc3YTIyNGRlM2IwZTc3MzBhOThkOGUxYWE
+
+graphql type
+https://nk0628.atlassian.net/wiki/external/ODdkYmE3ZWZkYTE2NDg0Y2E5MmU0Y2U0ZWZhYzdkZmY
