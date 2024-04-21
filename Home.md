@@ -178,3 +178,9 @@ https://nk0628.atlassian.net/wiki/external/ZTgxZGI5MzMyNGVhNGM1MmI5YzExNTc0YTQ1Y
 
 enum
 https://nk0628.atlassian.net/wiki/external/ODQ5YTYxY2JmYmJkNDBkNTkxMzc3N2M5OGZjNjhjMmE
+
+react-pdf
+https://wholesale-barometer-a89.notion.site/React-PDF-2e015a0d0b0240c8b6ff88c4def7357a?pvs=4
+
+turborepo
+https://wholesale-barometer-a89.notion.site/turborepo-904d42feff4b4b80a478bc04a62f5fa3?pvs=74
