@@ -184,3 +184,6 @@ https://wholesale-barometer-a89.notion.site/React-PDF-2e015a0d0b0240c8b6ff88c4de
 
 turborepo
 https://wholesale-barometer-a89.notion.site/turborepo-904d42feff4b4b80a478bc04a62f5fa3?pvs=74
+
+実装方法
+https://wholesale-barometer-a89.notion.site/e62811c189b547a8a6450d69b0a2873f
