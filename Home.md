@@ -204,3 +204,5 @@ react-hook-formとzod
 https://wholesale-barometer-a89.notion.site/react-hook-form-zod-d0bec02d2ead4af7a26a544cace1880b?pvs=4
 
 https://wholesale-barometer-a89.notion.site/80ab7f14114a4977b9b10ce14e38cc81?pvs=4
+
+https://wholesale-barometer-a89.notion.site/SSO-1e7b069d5a7440cfa4da2226c005759f?pvs=4
