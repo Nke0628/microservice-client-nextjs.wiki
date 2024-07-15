@@ -211,3 +211,5 @@ https://wholesale-barometer-a89.notion.site/Atomic-Design-fd700cc4ddf147069cfba2
 
 結果
 https://wholesale-barometer-a89.notion.site/24-bb01f75a96814d799b7b75debb8e0968
+
+https://wholesale-barometer-a89.notion.site/098efe895f6d4252bd07e0cec875aadf#05ece08260864f98ac82bc1bc4209ff0
