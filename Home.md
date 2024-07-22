@@ -216,3 +216,5 @@ https://wholesale-barometer-a89.notion.site/098efe895f6d4252bd07e0cec875aadf#05e
 
 
 https://wholesale-barometer-a89.notion.site/24-70e69c28e783454fba0e353bf2260e10?pvs=4
+
+https://wholesale-barometer-a89.notion.site/c4bfe70ead564cb188c7060824e0bb5f?pvs=4
